@@ -1,0 +1,17 @@
+
+<app-menu></app-menu>
+<div class="flex justify-center mt-10">
+  <section class="bg-white shadow-lg rounded-2xl p-8 w-full max-w-md border border-gray-200">
+    <h1 class="text-2xl font-bold text-gray-800 mb-6 text-center">Perfil del Empleado</h1>
+    @if (empleado) {
+        <div class="space-y-4">
+      <p class="text-gray-700"><span class="font-semibold text-gray-900">ID Empleado:</span> {{ empleado.idEmpleado }}</p>
+      <p class="text-gray-700"><span class="font-semibold text-gray-900">Apellido:</span> {{ empleado.apellido }}</p>
+      <p class="text-gray-700"><span class="font-semibold text-gray-900">Oficio:</span> {{ empleado.oficio }}</p>
+      <p class="text-gray-700"><span class="font-semibold text-gray-900">Salario:</span> {{ empleado.salario }}</p>
+      <p class="text-gray-700"><span class="font-semibold text-gray-900">Director:</span> {{ empleado.director }}</p>
+    </div>
+    }
+    
+  </section>
+</div>

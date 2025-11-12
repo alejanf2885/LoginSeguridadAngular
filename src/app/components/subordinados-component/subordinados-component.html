@@ -1,0 +1,34 @@
+<app-menu></app-menu>
+
+<div class="flex justify-center mt-10 px-4">
+  <section class="bg-white shadow-lg rounded-2xl p-8 w-full max-w-3xl border border-gray-200">
+    <h1 class="text-3xl font-bold text-gray-800 mb-8 text-center">Subordinados</h1>
+
+    @if (subordinados && subordinados.length > 0) {
+      <div class="grid gap-6">
+        @for (empleado of subordinados; track $index) {
+          <div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-md transition-shadow border border-gray-200">
+            <p class="text-gray-700 mb-1">
+              <span class="font-semibold text-gray-900">ID Empleado:</span> {{ empleado.idEmpleado }}
+            </p>
+            <p class="text-gray-700 mb-1">
+              <span class="font-semibold text-gray-900">Apellido:</span> {{ empleado.apellido }}
+            </p>
+            <p class="text-gray-700 mb-1">
+              <span class="font-semibold text-gray-900">Oficio:</span> {{ empleado.oficio }}
+            </p>
+            <p class="text-gray-700 mb-1">
+              <span class="font-semibold text-gray-900">Salario:</span> {{ empleado.salario | currency }}
+            </p>
+            <p class="text-gray-700">
+              <span class="font-semibold text-gray-900">Director:</span> {{ empleado.director }}
+            </p>
+          </div>
+        }
+      </div>
+    } @else {
+      <p class="text-center text-gray-500 mt-6">No hay subordinados para mostrar.</p>
+    }
+  </section>
+</div>
+
